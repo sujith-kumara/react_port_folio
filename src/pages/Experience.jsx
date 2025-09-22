@@ -10,6 +10,12 @@ const Experience = () => {
       description: "Teaching and mentoring undergraduates in CS; research in AI & Remote Sensing."
     },
     {
+      title: "Research Intern (LiDAR Point Cloud Completion)",
+      subtitle: "International Internship Pilot Program (IIPP) YunTech, Taiwan",
+      date: "2024 – 2025",
+      description: "Worked on LiDAR point cloud data processing and analysis."
+    },
+    {
       title: "Web Reporter",
       subtitle: "IEEE Kerala Section",
       date: "2022",
